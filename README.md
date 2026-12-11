@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ShopEase – AI-Powered E-commerce Customer Support Portal
 
 ShopEase is a full-stack e-commerce customer support portal built with **React (Vite)**, **Node.js / Express**, **MongoDB Atlas**, **Socket.IO**, **Redis**, **Google Gemini**, and **Pinecone**. It supports role-based workflows for **Customers**, **Support Agents**, and **Administrators**, including real-time chat, order ownership verification, Redis FAQ caching, and Retrieval-Augmented Generation (RAG) AI assistance.
@@ -200,3 +201,6 @@ npm run build
    - `VITE_API_URL=https://<your-render-backend>.onrender.com/api`
    - `VITE_SOCKET_URL=https://<your-render-backend>.onrender.com`
 3. `frontend/vercel.json` handles client-side React Router rewrites automatically.
+=======
+# intern-project
+>>>>>>> b0965e6e4f686aded5749505bfb43747ab079e4f
